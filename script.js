@@ -12,14 +12,14 @@ const doctors = [
         id: 2,
         name: "Dr. Priya Verma",
         specialization: "Dermatologist",
-        fee: 600,
+        fee: 60,
         icon: "👩‍⚕️"
     },
     {
         id: 3,
         name: "Dr. Amit Patel",
         specialization: "Neurologist",
-        fee: 500,
+        fee: 100,
         icon: "👨‍⚕️"
     },
     {

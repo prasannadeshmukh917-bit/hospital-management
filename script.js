@@ -19,7 +19,7 @@ const doctors = [
         id: 3,
         name: "Dr. Amit Patel",
         specialization: "Neurologist",
-        fee: 1000,
+        fee: 500,
         icon: "👨‍⚕️"
     },
     {

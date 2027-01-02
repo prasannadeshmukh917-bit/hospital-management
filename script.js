@@ -28,6 +28,13 @@ const doctors = [
         specialization: "Dentist",
         fee: 500,
         icon: "👩‍⚕️"
+    },
+    {
+        id: 5,
+        name: "Dr. Prasanna Deshmukh",
+        specialization: "Dentist",
+        fee: 500,
+        icon: "👨‍⚕️"
     }
 ];
 

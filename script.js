@@ -5,7 +5,7 @@ const doctors = [
         id: 1,
         name: "Dr. Rahul Sharma",
         specialization: "Cardiologist",
-        fee: 800,
+        fee: 500,
         icon: "👨‍⚕️"
     },
     {
